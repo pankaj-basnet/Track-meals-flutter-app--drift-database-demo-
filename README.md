@@ -1,17 +1,8 @@
-# realdrift
+## realdrift
 
-A new Flutter project.
+Track your meals/food.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| SN | Screenshot A | Screenshot B | Screenshot C | Screenshot D |
+| :--- | :--- | :--- | :--- | :--- |
+| **1** |  <img src="assets/readme/Screenshot_1.jpg" width="250"/>  |  <img src="assets/readme/Screenshot_2.jpg" width="250"/>  | <img src="assets/readme/Screenshot_3.png" width="250"/> |   <img src="" width="250"/>  |
